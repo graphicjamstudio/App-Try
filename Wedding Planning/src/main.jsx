@@ -13,7 +13,7 @@ const tabs = [{id:'common',name:'Common',tag:'Together'},{id:'groom',name:'Groom
 function App(){
   const [session,setSession]=useState(null), [tasks,setTasks]=useState([]), [tab,setTab]=useState('common');
   const [showSplash,setShowSplash]=useState(true), [deadlineDraft,setDeadlineDraft]=useState(''), [subDeadline,setSubDeadline]=useState({});
-  const [weddingDate,setWeddingDate]=useState(()=>localStorage.getItem('wedding-date')||'');
+  const [weddingDate,setWeddingDate]=useState(()=>localStorage.getItem('wedding-date')||'2027-04-26');
   const [loading,setLoading]=useState(false), [error,setError]=useState(''), [draft,setDraft]=useState('');
   const [adding,setAdding]=useState(false), [expanded,setExpanded]=useState({}), [subDraft,setSubDraft]=useState({});
   const [edit,setEdit]=useState(null), [editText,setEditText]=useState(''), [notesOpen,setNotesOpen]=useState({});
